@@ -1,12 +1,15 @@
 # alphastell
 
-Input: VMEC equilibrium (`wout.nc`) and parameters
+Stellarator blanket and coil design as detailed B-rep solids, built on [cadrum](https://github.com/lzpel/cadrum).
 
-Output: feasibility verdict and design drawings for a stellarator
-
-1. TBR (tritium breeding ratio)<br>does the fuel cycle close at ≥ 1.1–1.15?
-2. Is the dose to the coils shielded well enough?
-3. Does the same conclusion hold once the structure is resolved instead of homogenizing the materials?
+- **Input**<br>VMEC equilibrium (`wout.nc`) and parameters
+- **Output**<br>B-rep solids of the blanket and finite-section coils (STEP, DAGMC), with the ARIES-CS radial build as the reference
+- **In development (towards OSSFE 2027)**<br>Derivatives of B-rep geometric quantities (surface positions, distances, volumes) with respect to design parameters, and optimization of physics objectives under clearance
+  constraints such as coil to first wall
+- **Questions**
+	1. TBR (tritium breeding ratio): does the fuel cycle close at ≥ 1.1–1.15?
+	2. Is the dose to the coils shielded well enough?
+	3. Does the same conclusion hold once the structure is resolved instead of homogenizing the materials?
 
 ![image.png](figure/image.png)
 
